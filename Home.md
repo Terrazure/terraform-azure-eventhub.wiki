@@ -1,3 +1,5 @@
+# Azure Event Hubs — A big data streaming platform and event ingestion service
+
 In this article
 ---------------
 
